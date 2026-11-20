@@ -94,3 +94,17 @@ footer {
     height: auto;
     display: block;
 }
+
+@media screen and (min-width: 600px){
+    #temples{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+}
+
+@media screen and (min-width: 900px){
+    #temples {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
