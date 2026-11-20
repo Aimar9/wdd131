@@ -140,8 +140,8 @@ function getYear(temple){
 }
 
 navLinks.forEach(link => {
-    link.addEventListener("click", Event => {
-        Event.preventDefault();
+    link.addEventListener("click", event => {
+        event.preventDefault();
 
         switch (link.textContent) {
             case "Old":
