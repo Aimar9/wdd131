@@ -1,0 +1,195 @@
+:root{
+    --volcano: #1F2A36;
+    --sunset: #C2410C;
+    --sillar: #F7F3EE;
+    --sky: #1D6F9A;
+}
+
+body{
+    margin: 0;
+    font-family: "Open Sans", sans-serif;
+    line-height: 1.6;
+    color: var(--volcano);
+    background: var(--volcano);
+}
+
+h1, h2, .heading-font{
+    font-family: "Poppins", sans-serif;
+}
+
+header, footer{
+    color: var(--sillar);
+    padding: 1rem;
+}
+
+header{
+    border-bottom: 5px solid var(--sunset);
+}
+
+h1{
+    margin: 0;
+    font-size: 1.6rem;
+}
+
+header p{
+    margin: 0;
+}
+
+footer{
+    text-align: center;
+}
+
+main{
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+section{
+    background: var(--sillar);
+    border-left: 6px solid var(--sunset);
+    border-radius: 8px;
+    padding: 1rem 1.25rem;
+    margin-bottom: 1.5rem;
+    animation: slide-up 0.7s ease backwards;
+}
+
+h2{
+    margin-top: 0;
+}
+
+.colors{
+    list-style: none;
+    padding: 0;
+}
+
+.colors li{
+    margin-bottom: 0.5rem;
+}
+
+.swatch{
+    display: inline-block;
+    width: 28px;
+    height: 28px;
+    border: 2px solid var(--volcano);
+    border-radius: 50%;
+    vertical-align: middle;
+}
+
+.volcano{
+    background: var(--volcano);
+}
+
+.sunset{
+    background: var(--sunset);
+}
+
+.sillar{
+    background: var(--sillar);
+}
+
+.sky{
+    background: var(--sky);
+}
+
+.heading-font{
+    font-weight: 700;
+}
+
+.heading-font, .body-font{
+    font-size: 1.6rem;
+    color: var(--sky);
+    margin-bottom: 0;
+}
+
+.wireframes{
+    display: grid;
+    gap: 1.5rem;
+}
+
+figure{
+    margin: 0;
+}
+
+figcaption{
+    text-align: center;
+    font-weight: 600;
+}
+
+.wf{
+    border: 3px solid var(--volcano);
+    border-radius: 8px;
+    padding: 0.5rem;
+    display: grid;
+    gap: 0.5rem;
+}
+
+.mobile{
+    max-width: 260px;
+    margin: 0 auto;
+}
+
+.row{
+    display: flex;
+    gap: 0.5rem;
+}
+
+.box{
+    flex: 1;
+    border: 2px dashed var(--volcano);
+    background: #fff;
+    padding: 0.5rem;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.wide{
+    flex: 2;
+}
+
+.dark{
+    background: var(--volcano);
+    color: var(--sillar);
+}
+
+.hero{
+    background: var(--sky);
+    color: #fff;
+    min-height: 80px;
+}
+
+.cta{
+    background: var(--sunset);
+    color: #fff;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes slide-up{
+    from{
+        opacity: 0;
+        transform: translate(30px);
+    }
+}
+
+@keyframes pulse{
+    50%{
+        transform: scale(1.05);
+    }
+}
+
+@media (min-width: 700px){
+    h1{
+        font-size: 2.4rem;
+    }
+
+    .wireframes{
+        grid-template-columns: 1fr 2fr;
+        align-items: start;
+    }
+}
+
+@media (prefers-reduced-motion: reduce){
+    * {
+        animation: none !important;
+    }
+}
